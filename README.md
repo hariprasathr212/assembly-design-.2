@@ -1,7 +1,7 @@
 # assembly-design-2
 Aim
 
-To create a 3D assembly of three individually modelled parts (a shaft-type assembly) in the 3DEXPERIENCE CATIA Assembly Design app. The parts are positioned on a common axis and constrained relative to each other, then checked for correct fit and alignment.
+To create a 3D assembly of three individually modelled parts (a shaft-type assembly) in the 3DEXPERIENCE CATIA Assembly Design app. The parts are positioned on a common axis and constrained relative to each other, then checked for correct fit and alignment
 
 Procedure
 
